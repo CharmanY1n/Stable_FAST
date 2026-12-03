@@ -8,7 +8,7 @@ Stable-FAST adapts the length of action chunks for autoregressive vision-languag
 
 ## Robot demonstrations
 
-Block manipulation on the AgileX Piper is one of ten object tasks in the multi-task comparison.
+Two AgileX Piper runs start with the orange block beside a bowl and a white basket. Follow the gripper from its starting position to the block and compare the pauses between motions. This clip shows one of the ten object tasks.
 
 https://github.com/user-attachments/assets/d0f927c9-6d50-424a-998d-684415dd7850
 
